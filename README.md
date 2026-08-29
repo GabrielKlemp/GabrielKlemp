@@ -12,7 +12,7 @@ Atualmente, estou focado em **Java e Spring Boot**, desenvolvendo APIs, trabalha
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="35px" title="Java"/>
@@ -27,61 +27,68 @@ Atualmente, estou focado em **Java e Spring Boot**, desenvolvendo APIs, trabalha
 </p>
 
 **Conhecimentos:**
+
 `Java` `Spring Boot` `APIs REST` `SQL` `Linux` `Git` `Docker` `Python` `Bash` `Ansible` `Redes` `Cibersegurança`
 
 ---
 
-### 🚀 Projetos em Destaque
+## 🚀 Projetos em Destaque
 
-🔹 **Desafio 100 Dias**
-Desenvolvimento e documentação de projetos práticos envolvendo **Java, Spring Boot, APIs, bancos de dados e boas práticas de desenvolvimento**.
+### 🔹 Desafio 100 Dias
 
-🔹 **Monitoramento de Infraestrutura**
+Desenvolvimento e documentação de projetos práticos envolvendo **Java, Spring Boot, APIs REST, bancos de dados e boas práticas de desenvolvimento**.
+
+### 🔹 Monitoramento de Infraestrutura
+
 Projeto voltado ao monitoramento de servidores e acompanhamento de métricas de infraestrutura.
 
-🔹 **Servidor de IA Local**
+### 🔹 Servidor de IA Local
+
 Ambiente para execução e experimentação de modelos de inteligência artificial localmente.
 
-🔹 **Automação com Ansible**
+### 🔹 Automação com Ansible
+
 Automação de tarefas administrativas e implantação de serviços em ambientes Linux.
 
 ---
 
-### 🏅 Certificações
+## 🏅 Certificações
 
-* **Implantação de Redes Wireless**
-* **Google Cloud Cybersecurity Certificate**
+- **Implantação de Redes Wireless**
+- **Google Cloud Cybersecurity Certificate**
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="left">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=GabrielKlemp&show_icons=true&theme=tokyonight&custom_title=Minhas%20Estat%C3%ADsticas"
+    src="https://github-readme-stats.vercel.app/api?username=GabrielKlemp&show_icons=true&theme=tokyonight&hide_border=true"
   />
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielKlemp&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielKlemp&layout=compact&theme=tokyonight&hide_border=true"
   />
 </p>
 
 ---
 
-### 📫 Entre em contato
+## 📫 Entre em contato
 
 <p align="left">
   <a href="mailto:gklempmelo@gmail.com">
-    <img src="https://logo.svgcdn.com/l/google-gmail.svg" width="36px" title="E-mail"/>
+    <img
+      src="https://img.shields.io/badge/E--mail-gklempmelo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="E-mail"
+    />
   </a>
-  &nbsp;
+
   <a href="https://www.linkedin.com/in/gabriel-klemp-melo-b277982a6/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36px" title="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/GabrielKlemp">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36px" title="GitHub"/>
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Gabriel%20Klemp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
   </a>
 </p>
 
